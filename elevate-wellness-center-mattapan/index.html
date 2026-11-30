@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Elevate Wellness Center · Psychiatric care in Mattapan, MA</title>
+<meta name="description" content="Elevate Wellness Center is a psychiatric nurse practitioner practice in Mattapan, Massachusetts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,500&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#3a2340;--plum-2:#55325c;--ink:#2b2230;--muted:#6c5f70;
+  --cream:#fbf5ee;--sand:#f3e6d8;--apricot:#f2a46b;--rose:#e57f74;--gold:#f6c978;
+  --line:#e6d6c6;--radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 "Bricolage Grotesque",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em;color:var(--plum)}
+h1{font-size:clamp(2.1rem,7vw,3.6rem)}
+h2{font-size:clamp(1.6rem,5vw,2.3rem)}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+a{color:var(--plum-2)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;background:var(--plum);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--plum-2)}
+.btn.ghost{background:transparent;color:var(--plum);border:2px solid var(--plum)}
+.eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--rose);margin-bottom:.6em}
+
+/* nav */
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;max-width:1080px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font-family:Spectral,serif;font-weight:600;font-size:1.2rem;color:var(--plum);text-decoration:none}
+.nav .call{font-weight:700;text-decoration:none;color:var(--plum);padding:10px 0}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:28px 0 64px;background:linear-gradient(180deg,var(--cream) 0%,var(--sand) 100%)}
+.hero .wrap{display:grid;gap:28px}
+.hero p.lede{font-size:1.15rem;color:var(--muted);max-width:34ch}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.sun{width:100%;max-width:420px;justify-self:center}
+.sun .rise{transform-origin:50% 100%;animation:rise 2.4s ease-out both}
+@keyframes rise{from{transform:translateY(18px);opacity:.3}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.sun .rise{animation:none}html{scroll-behavior:auto}}
+
+section{padding:64px 0}
+.cards{display:grid;gap:16px;margin-top:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card .dot{width:38px;height:38px;border-radius:50%;margin-bottom:12px;background:radial-gradient(circle at 50% 100%,var(--apricot) 0 55%,var(--gold) 56% 100%)}
+.card p{color:var(--muted);margin:0}
+
+.steps{counter-reset:s;display:grid;gap:14px;margin-top:24px;padding:0;list-style:none}
+.steps li{position:relative;padding:20px 20px 20px 74px;background:var(--sand);border-radius:var(--radius)}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:18px;width:38px;height:38px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps b{display:block;color:var(--plum)}
+
+.about{background:var(--plum);color:#f5e9f2}
+.about h2{color:#fff}
+.about .eyebrow{color:var(--gold)}
+.about p{max-width:60ch}
+
+.info{display:grid;gap:14px;margin-top:20px}
+.info div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.info b{display:block;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);margin-bottom:4px}
+.info a{font-weight:700;font-size:1.1rem}
+
+.book{background:var(--sand)}
+.book .grid{display:grid;gap:28px}
+form{background:#fff;border-radius:var(--radius);padding:22px;border:1px solid var(--line)}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input,select{width:100%;min-height:50px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:var(--cream);color:var(--ink)}
+input:focus,select:focus{outline:3px solid var(--gold);border-color:var(--plum)}
+.note{font-size:.9rem;color:var(--muted);margin-top:12px}
+form .btn{width:100%;margin-top:18px}
+.done{display:none;margin-top:14px;padding:14px;border-radius:12px;background:var(--sand);color:var(--plum);font-weight:600}
+
+.crisis{text-align:center;padding:20px;font-weight:600;color:var(--plum);background:#fff;border-top:1px solid var(--line)}
+footer{padding:28px 0 40px;text-align:center;font-size:.9rem;color:var(--muted)}
+footer small{display:block;margin-top:6px;font-size:.8rem}
+
+@media (min-width:760px){
+  .hero{padding:48px 0 88px}
+  .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .info{grid-template-columns:repeat(3,1fr)}
+  .book .grid{grid-template-columns:1fr 1fr;align-items:start}
+}
+@media (min-width:1000px){.cards{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<div class="ll-concept" role="note">Concept made for Elevate Wellness Center by Lug &amp; Lantern. Not the official site.</div>
+<style>.ll-concept{position:sticky;top:0;z-index:9999;background:#1c2233;color:#f4f5f8;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px}</style>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Elevate Wellness Center home">
+    <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="20" r="9" fill="#f2a46b"/><rect x="0" y="20" width="30" height="10" fill="#fbf5ee"/><path d="M3 22h24" stroke="#3a2340" stroke-width="2.4" stroke-linecap="round"/></svg>
+    Elevate Wellness
+  </a>
+  <a class="call" href="tel:+12027026407">Call</a>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Psychiatric care · Mattapan, MA</div>
+      <h1>Feel steadier, one visit at a time.</h1>
+      <p class="lede">Psychiatric nurse practitioner care in Mattapan, Massachusetts.</p>
+      <div class="actions">
+        <a class="btn" href="#book">Request an appointment</a>
+        <a class="btn ghost" href="tel:+12027026407">202-702-6407</a>
+      </div>
+    </div>
+    <svg class="sun" viewBox="0 0 400 300" role="img" aria-label="Abstract sunrise">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c978"/><stop offset="1" stop-color="#e57f74"/></linearGradient>
+      </defs>
+      <g class="rise">
+        <circle cx="200" cy="215" r="150" fill="#f6c978" opacity=".25"/>
+        <circle cx="200" cy="215" r="110" fill="#f2a46b" opacity=".35"/>
+        <circle cx="200" cy="215" r="72" fill="url(#g1)"/>
+      </g>
+      <path d="M0 215 Q100 185 200 215 T400 215 V300 H0Z" fill="#55325c"/>
+      <path d="M0 245 Q110 220 220 248 T400 240 V300 H0Z" fill="#3a2340"/>
+    </svg>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">How we can help</div>
+    <h2>Care that fits your life</h2>
+    <div class="cards">
+      <div class="card"><div class="dot"></div><h3>Psychiatric evaluation</h3><p>A full first visit to understand what you're going through and what you want to change.</p></div>
+      <div class="card"><div class="dot"></div><h3>Medication management</h3><p>Starting, adjusting or reviewing medication, with a clear plan you help shape.</p></div>
+      <div class="card"><div class="dot"></div><h3>Follow-up visits</h3><p>Regular check-ins to see what's working and adjust as you go.</p></div>
+      <div class="card"><div class="dot"></div><h3>Ongoing support</h3><p>One consistent place to come back to as your needs change.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <div class="eyebrow">Getting started</div>
+    <h2>Three simple steps</h2>
+    <ol class="steps">
+      <li><b>Reach out</b>Send a short request or call. No health details needed yet.</li>
+      <li><b>We call you back</b>We'll talk about timing, insurance and payment, and find a visit time.</li>
+      <li><b>Your first visit</b>A relaxed evaluation, then a plan you agree on together.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="eyebrow">About</div>
+    <h2>A new practice in Mattapan</h2>
+    <p>Elevate Wellness Center is a psychiatric nurse practitioner practice that opened in Mattapan in November 2026. Pius Fon is the practice's CEO.</p>
+    <p>The goal is simple: make it easy to get started, and give you care that leaves you feeling more like yourself.</p>
+  </div>
+</section>
+
+<section id="info">
+  <div class="wrap">
+    <div class="eyebrow">Practical info</div>
+    <h2>Good to know</h2>
+    <div class="info">
+      <div><b>Location</b>Mattapan, MA 02126</div>
+      <div><b>Phone</b><a href="tel:+12027026407">202-702-6407</a></div>
+      <div><b>Insurance &amp; payment</b>Call to ask about insurance and payment.</div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Request an appointment</div>
+      <h2>Ready when you are</h2>
+      <p>Tell us how to reach you and when works best. We'll get back to you to set up a first visit.</p>
+      <p>Prefer to talk? <a href="tel:+12027026407"><b>Call 202-702-6407</b></a></p>
+    </div>
+    <form id="f" novalidate>
+      <label for="n">Your name</label>
+      <input id="n" name="name" autocomplete="name" required>
+      <label for="c">Phone or email</label>
+      <input id="c" name="contact" autocomplete="email" required>
+      <label for="t">Best times to reach you</label>
+      <select id="t" name="times">
+        <option>Weekday mornings</option>
+        <option>Weekday afternoons</option>
+        <option>Weekday evenings</option>
+        <option>Any time</option>
+      </select>
+      <p class="note">Please don't include health details here.</p>
+      <button class="btn" type="submit">Request an appointment</button>
+      <div class="done" id="done" role="status">This is a concept. On the real site this goes straight to Elevate Wellness Center.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="crisis">In crisis? Call or text 988.</div>
+<footer>
+  © 2026 Elevate Wellness Center
+  <small>Concept by Lug &amp; Lantern</small>
+</footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('done').style.display='block';});
+</script>
+</body>
+</html>
