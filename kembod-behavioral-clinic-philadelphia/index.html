@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kembod Behavioral Clinic | Psychiatric care in Philadelphia</title>
+<meta name="description" content="Psychiatric nurse practitioner care in Philadelphia, PA, in person and online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f2e7;--linen:#efe6d3;--forest:#1f3b34;--moss:#3f6b5c;--marigold:#e2a63b;--clay:#c4654a;--ink:#1c2a26;--muted:#5d6b66;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;color:var(--forest)}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;background:var(--forest);color:var(--paper);font-weight:600;text-decoration:none;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--moss)}
+.btn.ghost{background:transparent;color:var(--forest);border:2px solid var(--forest)}
+.btn.ghost:hover{background:var(--forest);color:var(--paper)}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Young Serif",serif;font-size:19px;color:var(--forest);text-decoration:none}
+.logo svg{flex:none}
+.top a.call{font-weight:600;text-decoration:none;color:var(--forest);min-height:44px;display:flex;align-items:center}
+.hero{padding:26px 0 56px;display:grid;gap:30px}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);font-weight:700;margin-bottom:12px}
+.hero h1{font-size:clamp(36px,9vw,60px)}
+.hero p.lead{font-size:19px;color:var(--muted);margin:16px 0 26px;max-width:34ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.art{width:100%;max-width:440px;justify-self:center}
+.art svg{width:100%;height:auto;display:block}
+@media (prefers-reduced-motion:no-preference){.sun{animation:rise 9s ease-in-out infinite alternate}@keyframes rise{to{transform:translateY(-10px)}}}
+section{padding:60px 0}
+.band{background:var(--linen)}
+h2{font-size:clamp(28px,6vw,40px);margin-bottom:10px}
+.sub{color:var(--muted);max-width:46ch;margin-bottom:30px}
+.cards{display:grid;gap:16px}
+.card{background:#fffdf8;border-radius:var(--r);padding:24px;border:1px solid #e5dcc7}
+.card .dot{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px}
+.card h3{font-size:21px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:16px}
+.steps{display:grid;gap:18px;counter-reset:s}
+.step{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start}
+.step::before{counter-increment:s;content:counter(s);width:52px;height:52px;border-radius:50%;background:var(--marigold);color:var(--forest);font:400 22px "Young Serif",serif;display:grid;place-items:center}
+.step h3{font-size:20px;margin:10px 0 4px}
+.step p{color:var(--muted)}
+.about{display:grid;gap:26px;align-items:center}
+.about .mark{background:var(--forest);border-radius:var(--r);aspect-ratio:1/1;max-width:320px;width:100%;justify-self:center;display:grid;place-items:center}
+.about p{margin-bottom:14px}
+.info{display:grid;gap:14px}
+.info div{background:#fffdf8;border-radius:var(--r);padding:20px 22px;border:1px solid #e5dcc7}
+.info b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin-bottom:4px}
+.info a{font-weight:600;color:var(--forest)}
+.req{background:var(--forest);color:var(--paper)}
+.req h2{color:var(--paper)}
+.req .sub{color:#cfd9d4}
+form{display:grid;gap:14px;max-width:560px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:14px 16px;border-radius:12px;border:1px solid #6f8f84;background:#f7f2e7;color:var(--ink);min-height:52px;width:100%}
+textarea{min-height:90px;resize:vertical}
+.note{font-size:14px;color:#e9c98a}
+.req .btn{background:var(--marigold);color:var(--forest)}
+.req .btn:hover{background:#f0bb5c}
+.done{display:none;background:#2c4c43;border-radius:12px;padding:18px;font-weight:600}
+.crisis{background:var(--clay);color:#fff;text-align:center;padding:16px 22px;font-weight:600}
+.crisis a{color:#fff}
+footer{padding:30px 0 40px;color:var(--muted);font-size:15px;text-align:center}
+footer small{display:block;margin-top:6px;font-size:13px}
+@media(min-width:760px){
+ .hero{grid-template-columns:1.1fr .9fr;align-items:center;padding:50px 0 80px}
+ .cards{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:repeat(3,1fr)}
+ .step{grid-template-columns:1fr}
+ .about{grid-template-columns:.8fr 1.2fr}
+ .info{grid-template-columns:repeat(3,1fr)}
+ section{padding:84px 0}
+}
+@media(min-width:1000px){.cards{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<div class="ll-concept" role="note">Concept made for Kembod Behavioral Clinic by Lug &amp; Lantern. Not the official site.</div>
+<style>.ll-concept{position:sticky;top:0;z-index:9999;background:#1c2233;color:#f4f5f8;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px}</style>
+
+<div class="wrap">
+ <header class="top">
+  <a class="logo" href="#"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1f3b34"/><path d="M7 23a10 10 0 0 1 20 0" fill="none" stroke="#e2a63b" stroke-width="3" stroke-linecap="round"/><circle cx="17" cy="13" r="3.5" fill="#c4654a"/></svg>Kembod Behavioral Clinic</a>
+  <a class="call" href="tel:+17372689101">Call</a>
+ </header>
+
+ <main>
+ <div class="hero">
+  <div>
+   <p class="eyebrow">Philadelphia, PA &middot; In person &amp; online</p>
+   <h1>Steady, personal psychiatric care.</h1>
+   <p class="lead">Evaluations and medication care with a psychiatric nurse practitioner, in Philadelphia or online.</p>
+   <div class="ctas">
+    <a class="btn" href="#request">Request an appointment</a>
+    <a class="btn ghost" href="tel:+17372689101">737-268-9101</a>
+   </div>
+  </div>
+  <div class="art" aria-hidden="true">
+   <svg viewBox="0 0 400 340">
+    <rect width="400" height="340" rx="28" fill="#efe6d3"/>
+    <circle class="sun" cx="200" cy="150" r="62" fill="#e2a63b"/>
+    <path d="M0 230 Q100 170 200 215 T400 200 V340 H0Z" fill="#3f6b5c"/>
+    <path d="M0 265 Q120 220 230 262 T400 250 V340 H0Z" fill="#1f3b34"/>
+    <path d="M60 340 C120 300 170 300 200 262" fill="none" stroke="#c4654a" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+   </svg>
+  </div>
+ </div>
+ </main>
+</div>
+
+<section class="band" id="services">
+ <div class="wrap">
+  <h2>How we can help</h2>
+  <p class="sub">Psychiatric care with a plan that fits your life.</p>
+  <div class="cards">
+   <div class="card"><div class="dot" style="background:#f4dfb3"><svg width="22" height="22" viewBox="0 0 22 22"><circle cx="9" cy="9" r="6" fill="none" stroke="#1f3b34" stroke-width="2.4"/><path d="M14 14l5 5" stroke="#1f3b34" stroke-width="2.4" stroke-linecap="round"/></svg></div><h3>Psychiatric evaluation</h3><p>A full first visit to understand what you're facing and what you need.</p></div>
+   <div class="card"><div class="dot" style="background:#efcdbf"><svg width="22" height="22" viewBox="0 0 22 22"><rect x="4" y="7" width="14" height="8" rx="4" fill="none" stroke="#1f3b34" stroke-width="2.4"/><path d="M11 7v8" stroke="#1f3b34" stroke-width="2.4"/></svg></div><h3>Medication management</h3><p>Careful prescribing, with changes made together.</p></div>
+   <div class="card"><div class="dot" style="background:#cfe0d8"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M4 12a7 7 0 1 0 2-5" fill="none" stroke="#1f3b34" stroke-width="2.4" stroke-linecap="round"/><path d="M4 3v5h5" fill="none" stroke="#1f3b34" stroke-width="2.4" stroke-linecap="round"/></svg></div><h3>Follow-up visits</h3><p>Regular check-ins to see what's working and adjust.</p></div>
+   <div class="card"><div class="dot" style="background:#f4dfb3"><svg width="22" height="22" viewBox="0 0 22 22"><rect x="3" y="4" width="16" height="11" rx="2" fill="none" stroke="#1f3b34" stroke-width="2.4"/><path d="M8 19h6" stroke="#1f3b34" stroke-width="2.4" stroke-linecap="round"/></svg></div><h3>In person or online</h3><p>Meet in Philadelphia or by secure video, whichever is easier.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="how">
+ <div class="wrap">
+  <h2>Getting started</h2>
+  <p class="sub">Three simple steps to your first visit.</p>
+  <div class="steps">
+   <div class="step"><div><h3>Reach out</h3><p>Send a request below or call. Just your name and the best times.</p></div></div>
+   <div class="step"><div><h3>Quick call back</h3><p>We'll talk through fit, scheduling, insurance and payment.</p></div></div>
+   <div class="step"><div><h3>First visit</h3><p>Your evaluation, in person or online, and a plan made together.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="about">
+ <div class="wrap about">
+  <div class="mark" aria-hidden="true">
+   <svg viewBox="0 0 200 200" width="70%"><circle cx="100" cy="100" r="80" fill="none" stroke="#3f6b5c" stroke-width="2"/><circle cx="100" cy="100" r="56" fill="none" stroke="#3f6b5c" stroke-width="2"/><path d="M40 130a60 60 0 0 1 120 0" fill="none" stroke="#e2a63b" stroke-width="10" stroke-linecap="round"/><circle cx="100" cy="88" r="16" fill="#c4654a"/></svg>
+  </div>
+  <div>
+   <h2>Meet Oluwakemi Koku</h2>
+   <p>Kembod Behavioral Clinic is led by Oluwakemi Koku, a psychiatric-mental health nurse practitioner. The practice opened in Philadelphia in 2026.</p>
+   <p>Visits are offered in person in Philadelphia and online.</p>
+   <a class="btn ghost" href="#request">Request an appointment</a>
+  </div>
+ </div>
+</section>
+
+<section id="info">
+ <div class="wrap">
+  <h2>Practical info</h2>
+  <div class="info">
+   <div><b>Location</b>Philadelphia, PA 19132<br>Online visits also available</div>
+   <div><b>Phone</b><a href="tel:+17372689101">737-268-9101</a></div>
+   <div><b>Insurance &amp; payment</b>Call to ask about insurance and payment.</div>
+  </div>
+ </div>
+</section>
+
+<section class="req" id="request">
+ <div class="wrap">
+  <h2>Request an appointment</h2>
+  <p class="sub">Leave your details and we'll be in touch to set up a time.</p>
+  <form id="f">
+   <label>Your name<input name="name" autocomplete="name" required></label>
+   <label>Phone or email<input name="contact" autocomplete="email" required></label>
+   <label>Visit type<select name="type"><option>No preference</option><option>In person</option><option>Online</option></select></label>
+   <label>Best days and times<textarea name="times" placeholder="e.g. weekday mornings"></textarea></label>
+   <p class="note">Please don't include health details here.</p>
+   <button class="btn" type="submit">Send request</button>
+   <p class="done" id="done" role="status">This is a concept. On the real site this goes straight to Kembod Behavioral Clinic.</p>
+  </form>
+ </div>
+</section>
+
+<div class="crisis">In crisis? Call or text <a href="tel:988">988</a>.</div>
+
+<footer>
+ <div class="wrap">© 2026 Kembod Behavioral Clinic<small>Concept by Lug &amp; Lantern</small></div>
+</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('done').style.display='block';});
+</script>
+</body>
+</html>
