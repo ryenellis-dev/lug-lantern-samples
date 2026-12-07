@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Krasik's L.L.C · Psychiatric care in Allentown, PA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,500;0,600;1,500&family=Lexend:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2c2236; --soft:#5e5068; --plum:#4a2f57; --plum-d:#35203f;
+  --apricot:#f2b48a; --peach:#fbe6d6; --cream:#fdf8f3; --line:#eadfd6;
+  --serif:"Crimson Pro",Georgia,serif; --sans:"Lexend",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:300 17px/1.65 var(--sans);color:var(--ink);background:var(--cream);overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;color:var(--plum-d)}
+h2{font-size:clamp(30px,6vw,42px);margin-bottom:14px}
+.eyebrow{font:500 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#a0634a;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;font:500 16px var(--sans);text-decoration:none;border:0;cursor:pointer}
+.btn-main{background:var(--plum);color:#fff}
+.btn-main:hover{background:var(--plum-d)}
+.btn-ghost{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.mark{font:600 22px var(--serif);color:var(--plum-d);text-decoration:none}
+.top a.call{font:500 15px var(--sans);color:var(--plum);text-decoration:none;padding:10px 0}
+
+/* hero */
+.hero{position:relative;padding:28px 0 70px;overflow:hidden}
+.dawn{position:absolute;left:-10%;right:-10%;bottom:0;width:120%;height:260px;pointer-events:none;z-index:0}
+.hero{padding-bottom:150px}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(40px,10vw,68px);max-width:12ch;margin-bottom:18px}
+.hero h1 em{font-style:italic;color:#a0634a}
+.hero p.lead{font-size:clamp(17px,3.6vw,20px);color:var(--soft);max-width:34ch;margin-bottom:28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.cta-row .btn{flex:1 1 220px}
+@media(min-width:720px){.cta-row .btn{flex:0 0 auto}}
+
+/* services */
+section{padding:72px 0}
+.svc{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;gap:16px;margin-top:30px}
+@media(min-width:720px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:22px;padding:26px 24px}
+.card svg{width:44px;height:44px;margin-bottom:14px}
+.card h3{font-size:25px;margin-bottom:6px}
+.card p{color:var(--soft);font-size:16px}
+
+/* steps */
+.steps{list-style:none;display:grid;gap:22px;margin-top:30px;counter-reset:s}
+@media(min-width:720px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{counter-increment:s;padding-left:58px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--peach);color:var(--plum-d);font:600 22px/42px var(--serif);text-align:center}
+.steps h3{font-size:23px;margin-bottom:4px}
+.steps p{color:var(--soft);font-size:16px}
+
+/* about */
+.about{background:var(--plum);color:#f6eef3}
+.about h2{color:#fff}
+.about .eyebrow{color:var(--apricot)}
+.about-grid{display:grid;gap:30px;align-items:center}
+@media(min-width:760px){.about-grid{grid-template-columns:1.4fr 1fr}}
+.about p{color:#e7dbe6;max-width:52ch;margin-bottom:12px}
+.cred{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.cred span{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 14px;font-size:14px}
+.about svg{width:100%;max-width:300px;justify-self:center}
+
+/* info */
+.info-grid{display:grid;gap:16px;margin-top:26px}
+@media(min-width:720px){.info-grid{grid-template-columns:repeat(3,1fr)}}
+.info{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+.info h3{font-size:21px;margin-bottom:6px}
+.info p,.info a{color:var(--soft);font-size:16px}
+.info a{color:var(--plum);font-weight:500;text-decoration:none}
+
+/* form */
+.ask{background:var(--peach)}
+.ask-box{background:#fff;border-radius:26px;padding:30px 22px;max-width:620px;margin:0 auto;box-shadow:0 20px 50px -30px rgba(74,47,87,.45)}
+@media(min-width:600px){.ask-box{padding:40px}}
+.ask-box h2{margin-bottom:8px}
+.ask-box > p{color:var(--soft);margin-bottom:22px}
+label{display:block;font-weight:500;font-size:15px;margin:14px 0 6px;color:var(--ink)}
+input,select,textarea{width:100%;font:300 16px var(--sans);padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--cream);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--apricot);border-color:var(--apricot)}
+.note{font-size:14px;color:#8a5a45;background:var(--cream);border-radius:12px;padding:10px 14px;margin-top:16px}
+.ask-box .btn{width:100%;margin-top:20px}
+.done{display:none;margin-top:18px;padding:16px;border-radius:14px;background:#efe6f2;color:var(--plum-d);font-weight:400}
+.crisis{text-align:center;font-size:15px;color:var(--soft);margin-top:26px}
+.crisis strong{color:var(--plum-d)}
+
+footer{padding:34px 0 44px;text-align:center;font-size:14px;color:var(--soft)}
+footer .by{margin-top:6px;font-size:12px;opacity:.75}
+
+.sun{transform-origin:50% 100%;animation:rise 2.4s ease-out both}
+@keyframes rise{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.sun{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="ll-concept" role="note">Concept made for Krasik's L.L.C by Lug &amp; Lantern. Not the official site.</div>
+<style>.ll-concept{position:sticky;top:0;z-index:9999;background:#1c2233;color:#f4f5f8;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px}</style>
+
+<header class="hero">
+  <svg class="dawn" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="g" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#f2b48a" stop-opacity=".75"/><stop offset=".55" stop-color="#fbe6d6" stop-opacity=".55"/><stop offset="1" stop-color="#fdf8f3" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="1200" height="520" fill="url(#g)"/>
+    <circle class="sun" cx="860" cy="430" r="110" fill="#f2b48a" opacity=".55"/>
+    <path d="M0 430 C200 370 360 400 520 380 S860 320 1200 370 V520 H0Z" fill="#e9c7cf" opacity=".55"/>
+    <path d="M0 470 C240 430 420 460 640 440 S980 410 1200 440 V520 H0Z" fill="#c9a3bf" opacity=".5"/>
+  </svg>
+  <div class="wrap">
+    <nav class="top">
+      <a class="mark" href="#">Krasik's</a>
+      <a class="call" href="tel:+13474450099">(347) 445-0099</a>
+    </nav>
+    <p class="eyebrow" style="margin-top:34px">Psychiatric care · Allentown, PA</p>
+    <h1>Feel more like <em>yourself</em> again.</h1>
+    <p class="lead">Psychiatric evaluations and medication care with Polina Krasik, DNP, a psychiatric nurse practitioner.</p>
+    <div class="cta-row">
+      <a class="btn btn-main" href="#request">Request an appointment</a>
+      <a class="btn btn-ghost" href="tel:+13474450099">Call (347) 445-0099</a>
+    </div>
+  </div>
+</header>
+
+<section class="svc">
+  <div class="wrap">
+    <p class="eyebrow">How we can help</p>
+    <h2>Care that fits your life</h2>
+    <div class="cards">
+      <div class="card">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#fbe6d6"/><path d="M14 23h16M22 15v16" stroke="#4a2f57" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>Psychiatric evaluation</h3>
+        <p>A first visit to talk through what's going on and make a plan together.</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#fbe6d6"/><rect x="13" y="18" width="18" height="9" rx="4.5" fill="none" stroke="#4a2f57" stroke-width="2.5"/><path d="M22 18v9" stroke="#4a2f57" stroke-width="2.5"/></svg>
+        <h3>Medication management</h3>
+        <p>Thoughtful prescribing, explained clearly, adjusted as you go.</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#fbe6d6"/><path d="M14 26c3-6 6-9 8-9s5 3 8 9" fill="none" stroke="#4a2f57" stroke-width="2.5" stroke-linecap="round"/><circle cx="22" cy="13" r="2" fill="#4a2f57"/></svg>
+        <h3>Follow-up visits</h3>
+        <p>Regular check-ins to see what's working and what needs to change.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Getting started</p>
+    <h2>Three simple steps</h2>
+    <ol class="steps">
+      <li><h3>Reach out</h3><p>Send a short request below or call. No health details needed yet.</p></li>
+      <li><h3>We'll get back to you</h3><p>We'll find a time that works and answer questions about insurance and payment.</p></li>
+      <li><h3>Your first visit</h3><p>A relaxed, unhurried evaluation, and a plan you understand.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap about-grid">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>Polina Krasik, DNP, CRNP</h2>
+      <p>Polina Krasik is a psychiatric-mental health nurse practitioner with a Doctor of Nursing Practice degree. Krasik's L.L.C is a new independent practice in Allentown, serving the Lehigh Valley.</p>
+      <div class="cred"><span>Doctor of Nursing Practice</span><span>Psychiatric-mental health NP</span><span>Allentown, PA</span></div>
+    </div>
+    <svg viewBox="0 0 300 300" aria-hidden="true">
+      <defs><clipPath id="disc"><circle cx="150" cy="150" r="128"/></clipPath></defs>
+      <g clip-path="url(#disc)">
+        <rect width="300" height="300" fill="#5c3d6b"/>
+        <circle cx="150" cy="175" r="70" fill="#f2b48a"/>
+        <path d="M0 200 C60 170 110 190 160 180 S240 160 300 178 V300 H0Z" fill="#c9a3bf"/>
+        <path d="M0 232 C80 210 150 228 210 216 S270 206 300 214 V300 H0Z" fill="#e9c7cf"/>
+      </g>
+      <circle cx="150" cy="150" r="140" fill="none" stroke="#fbe6d6" stroke-opacity=".35" stroke-width="1.5"/>
+    </svg>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Good to know</p>
+    <h2>The practical bits</h2>
+    <div class="info-grid">
+      <div class="info"><h3>Where</h3><p>Allentown, PA 18104</p></div>
+      <div class="info"><h3>Call</h3><a href="tel:+13474450099">(347) 445-0099</a></div>
+      <div class="info"><h3>Insurance &amp; payment</h3><p>Call to ask about insurance and payment.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ask" id="request">
+  <div class="wrap">
+    <div class="ask-box">
+      <h2>Request an appointment</h2>
+      <p>Tell us how to reach you and when works best.</p>
+      <form id="f" novalidate>
+        <label for="n">Your name</label>
+        <input id="n" name="name" autocomplete="name" required>
+        <label for="c">Phone or email</label>
+        <input id="c" name="contact" autocomplete="email" required>
+        <label for="t">Best times to reach you</label>
+        <select id="t" name="times">
+          <option>Mornings</option><option>Afternoons</option><option>Evenings</option><option>Any time</option>
+        </select>
+        <p class="note">Please don't include health details here. We'll talk about that privately.</p>
+        <button class="btn btn-main" type="submit">Send request</button>
+        <p class="done" id="done" role="status">This is a concept. On the real site this goes straight to Krasik's L.L.C.</p>
+      </form>
+    </div>
+    <p class="crisis"><strong>In crisis?</strong> Call or text 988, any time.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Krasik's L.L.C · Allentown, PA</p>
+    <p class="by">Concept by Lug &amp; Lantern</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('done').style.display='block';});
+</script>
+</body>
+</html>
