@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>OpenMind Behavioral Health | Psychiatric care in Pittsburgh (concept)</title>
+<meta name="description" content="Concept website for OpenMind Behavioral Health, psychiatric care with Deborah Komora, CRNP, in Pittsburgh, PA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b2440;--soft:#5e5672;--wash:#efebf5;--paper:#fcfbf8;--violet:#5b4a8b;--violetdeep:#463770;--apricot:#ec9a5f;--sage:#9db394;--line:#ddd6e8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 Outfit,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15}
+a{color:var(--violet)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;max-width:1080px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Young Serif",serif;font-size:19px;color:var(--ink);text-decoration:none}
+.top .call{font-weight:600;text-decoration:none;padding:10px 14px;border-radius:999px;border:1.5px solid var(--line);color:var(--ink)}
+.btn{display:inline-block;background:var(--violet);color:#fff;font:600 17px Outfit,sans-serif;text-decoration:none;padding:16px 26px;border-radius:999px;border:0;cursor:pointer;min-height:52px}
+.btn:hover{background:var(--violetdeep)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{background:var(--wash);overflow:hidden}
+.hero .wrap{display:grid;gap:28px;padding-top:40px;padding-bottom:48px}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--violetdeep);background:#fff;border-radius:999px;padding:6px 14px;margin-bottom:16px}
+.hero h1{font-size:clamp(34px,8.5vw,56px);margin-bottom:16px}
+.hero p{font-size:19px;color:var(--soft);max-width:34ch;margin-bottom:26px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.art{max-width:420px;width:100%;justify-self:center}
+section{padding:64px 0}
+.kicker{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--violet);margin-bottom:8px}
+h2{font-size:clamp(28px,6vw,40px);margin-bottom:22px}
+.cards{display:grid;gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.card h3{font-size:22px;margin:12px 0 6px}
+.card p{color:var(--soft)}
+.dot{width:44px;height:44px;border-radius:14px;display:grid;place-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{background:var(--wash);border-radius:999px;padding:7px 14px;font-size:15px}
+.steps{display:grid;gap:18px;counter-reset:s;list-style:none}
+.steps li{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s);width:52px;height:52px;border-radius:50%;background:var(--apricot);color:var(--ink);display:grid;place-items:center;font:400 22px "Young Serif",serif}
+.steps h3{font-size:21px;margin-bottom:4px}
+.steps p{color:var(--soft)}
+.about{background:var(--ink);color:#f3f0f8}
+.about .kicker{color:var(--apricot)}
+.about p{color:#d9d3e6;max-width:60ch;margin-bottom:14px}
+.about .grid{display:grid;gap:30px;align-items:center}
+.info{display:grid;gap:16px}
+.info .card a{font-weight:600}
+.form{background:var(--wash)}
+form{background:#fff;border-radius:24px;padding:24px;display:grid;gap:16px;max-width:620px;border:1px solid var(--line)}
+label{display:grid;gap:6px;font-weight:500}
+input,select,textarea{font:inherit;padding:14px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);width:100%;min-height:50px}
+input:focus,select:focus,textarea:focus{outline:3px solid #c7b9e6;border-color:var(--violet)}
+.note{font-size:15px;color:var(--soft)}
+.done{display:none;background:var(--sage);color:var(--ink);border-radius:14px;padding:16px;font-weight:600}
+.crisis{background:#fff4ea;border-top:1px solid #f3d6bd;padding:18px 0;text-align:center;font-weight:500}
+footer{padding:30px 0 40px;color:var(--soft);font-size:15px;text-align:center}
+footer small{display:block;margin-top:6px;font-size:13px}
+@media(min-width:760px){
+ .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;padding-top:64px;padding-bottom:72px}
+ .cards{grid-template-columns:repeat(3,1fr)}
+ .steps{grid-template-columns:repeat(3,1fr)}
+ .steps li{grid-template-columns:1fr}
+ .about .grid{grid-template-columns:1.3fr .7fr}
+ .info{grid-template-columns:repeat(3,1fr)}
+}
+.sun{transform-origin:210px 150px;animation:rise 1.6s ease-out both}
+@keyframes rise{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.sun{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="ll-concept" role="note">Concept made for OpenMind Behavioral Health by Lug &amp; Lantern. Not the official site.</div>
+<style>.ll-concept{position:sticky;top:0;z-index:9999;background:#1c2233;color:#f4f5f8;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px}</style>
+
+<header class="top">
+  <a class="brand" href="#"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#5b4a8b"/><path d="M6 19a9 9 0 0 1 18 0" fill="#ec9a5f"/><path d="M4 19h22" stroke="#fcfbf8" stroke-width="2" stroke-linecap="round"/></svg>OpenMind</a>
+  <a class="call" href="tel:+14127606938">Call</a>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="tag">Accepting new clients · Pittsburgh, PA</span>
+      <h1>Psychiatric care where you feel heard.</h1>
+      <p>Evaluations, medication management and therapy for children, teens and adults.</p>
+      <div class="actions">
+        <a class="btn" href="#request">Request an appointment</a>
+        <a class="btn ghost" href="tel:+14127606938">412-760-6938</a>
+      </div>
+    </div>
+    <svg class="art" viewBox="0 0 420 320" role="img" aria-label="An abstract sun rising over soft hills">
+      <rect width="420" height="320" rx="36" fill="#fff"/>
+      <g class="sun"><circle cx="210" cy="170" r="88" fill="#ec9a5f"/><circle cx="210" cy="170" r="58" fill="#f4b989"/></g>
+      <path d="M0 214c70-40 140-40 210 0s140 40 210 0v70c0 20-16 36-36 36H36c-20 0-36-16-36-36z" fill="#9db394"/>
+      <path d="M0 250c80-34 150-26 220 6s140 30 200-6v34c0 20-16 36-36 36H36c-20 0-36-16-36-36z" fill="#5b4a8b"/>
+      <path d="M0 286c90-22 170-14 250 6s120 12 170-6v-2 0c0 20-16 36-36 36H36c-20 0-36-16-36-36z" fill="#2b2440"/>
+    </svg>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="kicker">How we help</p>
+    <h2>Care that fits what you need</h2>
+    <div class="cards">
+      <div class="card"><div class="dot" style="background:#efebf5"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5b4a8b" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg></div><h3>Psychiatric evaluation</h3><p>A full first visit to understand what's going on and what will help.</p></div>
+      <div class="card"><div class="dot" style="background:#fdeadb"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b8642a" stroke-width="2" stroke-linecap="round"><rect x="3" y="9" width="18" height="7" rx="3.5"/><path d="M12 9v7"/></svg></div><h3>Medication management</h3><p>Thoughtful prescribing and regular check-ins as things change.</p></div>
+      <div class="card"><div class="dot" style="background:#e7eee4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#56704f" stroke-width="2" stroke-linecap="round"><path d="M4 6h12a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3h-5l-4 3v-3H4z"/></svg></div><h3>Psychotherapy</h3><p>Talk therapy on its own or alongside medication, including CBT and DBT.</p></div>
+    </div>
+    <div class="chips" aria-label="Areas of focus">
+      <span>Depression</span><span>Anxiety</span><span>ADHD</span><span>Bipolar disorder</span><span>Autism</span><span>OCD</span><span>Mood disorders</span><span>PMDD</span><span>School issues</span><span>Stress</span>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">Getting started</p>
+    <h2>Three simple steps</h2>
+    <ol class="steps">
+      <li><div><h3>Reach out</h3><p>Send a request below or call. No health details needed yet.</p></div></li>
+      <li><div><h3>We call you back</h3><p>We'll find a time and go over insurance and what to bring.</p></div></li>
+      <li><div><h3>Your first visit</h3><p>New evaluations are in person in Pittsburgh. Telehealth is available for established patients when it fits.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">About</p>
+      <h2>Deborah Komora, CRNP</h2>
+      <p>Deborah is a dual board-certified nurse practitioner in family health and psychiatry, with nearly 20 years in nursing, including community psychiatry.</p>
+      <p>Care here is patient-centered: listening first, then building a plan together that may include medication, therapy, or both.</p>
+    </div>
+    <svg viewBox="0 0 200 200" width="200" height="200" aria-hidden="true" style="justify-self:center">
+      <circle cx="100" cy="100" r="96" fill="#463770"/>
+      <path d="M30 128a70 70 0 0 1 140 0" fill="#ec9a5f"/>
+      <path d="M18 128h164" stroke="#efebf5" stroke-width="6" stroke-linecap="round"/>
+      <path d="M100 40v18M58 56l12 12M142 56l-12 12" stroke="#f4b989" stroke-width="6" stroke-linecap="round"/>
+    </svg>
+  </div>
+</section>
+
+<section id="info">
+  <div class="wrap">
+    <p class="kicker">Visit</p>
+    <h2>Practical details</h2>
+    <div class="info">
+      <div class="card"><h3>Office</h3><p>1370 Old Freeport Road, Ste 1 AF<br>Pittsburgh, PA 15238</p></div>
+      <div class="card"><h3>Phone</h3><p><a href="tel:+14127606938">412-760-6938</a><br>Email: <a href="mailto:dkomoracrnp@gmail.com">dkomoracrnp@gmail.com</a></p></div>
+      <div class="card"><h3>Insurance</h3><p>Accepts Aetna, BlueCross BlueShield, Cigna, Highmark, Optum, UnitedHealthcare and others. Call to confirm your plan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="form" id="request">
+  <div class="wrap">
+    <p class="kicker">Request an appointment</p>
+    <h2>Let's find you a time</h2>
+    <form id="req" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Phone or email<input name="contact" autocomplete="tel" required></label>
+      <label>Who is the appointment for?<select name="who"><option>Me (adult)</option><option>My teen</option><option>My child</option></select></label>
+      <label>Best days and times<input name="times" placeholder="e.g. weekday mornings"></label>
+      <p class="note">Please don't include health details here. We'll talk about that on the phone.</p>
+      <button class="btn" type="submit">Send request</button>
+      <p class="done" id="done" role="status">This is a concept. On the real site this goes straight to OpenMind Behavioral Health.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="crisis">In crisis? Call or text <a href="tel:988">988</a>. For emergencies, call 911.</div>
+
+<footer>
+  <div class="wrap">© 2026 OpenMind Behavioral Health<small>Concept by Lug &amp; Lantern</small></div>
+</footer>
+
+<script>
+document.getElementById('req').addEventListener('submit',function(e){e.preventDefault();document.getElementById('done').style.display='block';});
+</script>
+</body>
+</html>
