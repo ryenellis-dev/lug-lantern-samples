@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Elana Genger Counseling &middot; New Canaan, CT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2a2433; --soft:#5f5768; --plum:#4b3a5c; --plum-d:#33263f;
+  --lav:#e7def0; --ochre:#d9a441; --oat:#f7f3ec; --line:#e5ded3; --sage:#b7c4b0;
+  --serif:"Newsreader",Georgia,serif; --sans:"Instrument Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.65 var(--sans);color:var(--ink);background:var(--oat);overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;color:var(--plum-d)}
+h2{font-size:clamp(30px,6.4vw,44px);margin-bottom:14px}
+.tag{display:inline-block;font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#8a6420;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;font:600 16px var(--sans);text-decoration:none;border:0;cursor:pointer}
+.btn-main{background:var(--plum);color:#fff}
+.btn-main:hover{background:var(--plum-d)}
+.btn-line{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}
+
+.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:12px}
+.mark{display:flex;align-items:center;gap:10px;font:500 20px var(--serif);color:var(--plum-d);text-decoration:none;line-height:1.1}
+.mark svg{width:32px;height:32px;flex:none}
+.top .call{font:600 15px var(--sans);color:var(--plum);text-decoration:none;padding:10px 0;white-space:nowrap}
+
+.hero{padding-bottom:46px}
+.hero-grid{display:grid;gap:30px;align-items:center;padding-top:22px}
+@media(min-width:840px){.hero-grid{grid-template-columns:1.1fr 1fr;padding-top:44px}}
+.hero h1{font-size:clamp(40px,10vw,68px);max-width:12ch;margin-bottom:18px}
+.hero h1 em{font-style:italic;color:#8a5c9e}
+.hero .lead{font-size:clamp(17px,3.6vw,20px);color:var(--soft);max-width:36ch;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .btn{flex:1 1 220px}
+@media(min-width:720px){.cta .btn{flex:0 0 auto}}
+.art{width:100%;max-width:420px;justify-self:center}
+.glow{animation:rise 6s ease-in-out infinite alternate}
+@keyframes rise{from{transform:translateY(6px)}to{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.glow{animation:none}html{scroll-behavior:auto}}
+
+section{padding:72px 0}
+.svc{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;gap:16px;margin-top:28px}
+@media(min-width:720px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{border-radius:22px 22px 22px 4px;padding:28px 24px;background:var(--oat);border:1px solid var(--line)}
+.card svg{width:48px;height:48px;margin-bottom:14px}
+.card h3{font-size:24px;margin-bottom:6px}
+.card p{color:var(--soft);font-size:16px}
+
+.steps{list-style:none;display:grid;gap:14px;margin-top:28px;counter-reset:s}
+@media(min-width:720px){.steps{grid-template-columns:repeat(3,1fr);gap:18px}}
+.steps li{counter-increment:s;position:relative;padding:22px 22px 22px 76px;background:#fff;border:1px solid var(--line);border-radius:18px}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:20px;width:40px;height:40px;border-radius:50%;background:var(--lav);color:var(--plum-d);font:500 22px/40px var(--serif);text-align:center}
+.steps h3{font-size:22px;margin-bottom:4px}
+.steps p{color:var(--soft);font-size:16px}
+
+.about{background:var(--plum-d);color:#ece6f1}
+.about h2{color:#fff}
+.about .tag{color:var(--ochre)}
+.about-grid{display:grid;gap:30px;align-items:center}
+@media(min-width:760px){.about-grid{grid-template-columns:1.4fr 1fr}}
+.about p{color:#d9d0e2;max-width:52ch;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 14px;font-size:14px}
+.about svg{width:100%;max-width:260px;justify-self:center}
+
+.info-grid{display:grid;gap:14px;margin-top:26px}
+@media(min-width:720px){.info-grid{grid-template-columns:repeat(3,1fr)}}
+.info{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.info h3{font-size:21px;margin-bottom:6px}
+.info p{color:var(--soft);font-size:16px}
+.info a{color:var(--plum);font-weight:600;text-decoration:none;font-size:17px}
+
+.ask{background:var(--lav)}
+.ask-box{background:#fff;border-radius:26px;padding:30px 22px;max-width:620px;margin:0 auto;box-shadow:0 24px 50px -34px rgba(51,38,63,.55)}
+@media(min-width:600px){.ask-box{padding:42px}}
+.ask-box h2{margin-bottom:8px}
+.ask-box > p{color:var(--soft);margin-bottom:20px}
+label{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}
+input,select{width:100%;font:400 16px var(--sans);padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--oat);color:var(--ink)}
+input:focus,select:focus{outline:2px solid #8a5c9e;border-color:#8a5c9e}
+.note{font-size:14px;color:#6a4a12;background:#f8edd6;border-radius:12px;padding:10px 14px;margin-top:16px}
+.ask-box .btn{width:100%;margin-top:20px}
+.done{display:none;margin-top:18px;padding:16px;border-radius:14px;background:var(--lav);color:var(--plum-d)}
+.crisis{text-align:center;font-size:15px;color:var(--soft);margin-top:26px}
+.crisis strong{color:var(--plum-d)}
+
+footer{padding:34px 0 44px;text-align:center;font-size:14px;color:var(--soft)}
+footer .by{margin-top:6px;font-size:12px;opacity:.75}
+</style>
+</head>
+<body>
+<div class="ll-concept" role="note">Concept made for Elana Genger Counseling by Lug &amp; Lantern. Not the official site.</div>
+<style>.ll-concept{position:sticky;top:0;z-index:9999;background:#1c2233;color:#f4f5f8;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px}</style>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="top">
+      <a class="mark" href="#">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 28V15a11 11 0 0 1 22 0v13" fill="#e7def0" stroke="#4b3a5c" stroke-width="2"/><circle cx="16" cy="17" r="4" fill="#d9a441"/></svg>
+        Elana Genger Counseling
+      </a>
+      <a class="call" href="tel:+19179136700">(917) 913-6700</a>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <p class="tag">Counseling &middot; New Canaan, CT</p>
+        <h1>Room to breathe, <em>and to be heard.</em></h1>
+        <p class="lead">Counseling with Elana Genger, LPC, in a new private practice in New Canaan.</p>
+        <div class="cta">
+          <a class="btn btn-main" href="#request">Request an appointment</a>
+          <a class="btn btn-line" href="tel:+19179136700">Call (917) 913-6700</a>
+        </div>
+      </div>
+      <svg class="art" viewBox="0 0 420 400" aria-hidden="true">
+        <path d="M30 400V190a180 180 0 0 1 360 0v210z" fill="#e7def0"/>
+        <path d="M80 400V210a130 130 0 0 1 260 0v190z" fill="#f7f3ec"/>
+        <g class="glow"><circle cx="210" cy="200" r="54" fill="#d9a441" opacity=".85"/></g>
+        <path d="M80 330c50-26 92-20 130-34s90-18 130 2v102H80z" fill="#b7c4b0"/>
+        <path d="M80 362c60-18 110-6 150-16s76-10 110 0v54H80z" fill="#4b3a5c"/>
+        <path d="M130 400V210a80 80 0 0 1 160 0v190" fill="none" stroke="#4b3a5c" stroke-width="2" opacity=".35"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="svc">
+  <div class="wrap">
+    <p class="tag">How I can help</p>
+    <h2>Support that fits your life</h2>
+    <div class="cards">
+      <div class="card">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#e7def0"/><path d="M14 19h20v11H24l-6 5v-5h-4z" fill="none" stroke="#4b3a5c" stroke-width="2.2" stroke-linejoin="round"/></svg>
+        <h3>Individual counseling</h3>
+        <p>One-on-one time to sort through what's on your mind.</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#f8edd6"/><circle cx="24" cy="24" r="7" fill="none" stroke="#4b3a5c" stroke-width="2.2"/><path d="M24 11v4M24 33v4M11 24h4M33 24h4" stroke="#4b3a5c" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <h3>A first conversation</h3>
+        <p>Talk about what brings you in and decide together what would help.</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#e3e9df"/><path d="M13 32c5-3 7-10 11-10s6 7 11 10" fill="none" stroke="#4b3a5c" stroke-width="2.2" stroke-linecap="round"/><path d="M24 22v-9" stroke="#4b3a5c" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <h3>Ongoing sessions</h3>
+        <p>Regular check-ins to keep moving forward as life changes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="tag">Getting started</p>
+    <h2>Three simple steps</h2>
+    <ol class="steps">
+      <li><h3>Reach out</h3><p>Send a short request below or call. No health details needed.</p></li>
+      <li><h3>Find a time</h3><p>Pick a time that works and ask about insurance and payment.</p></li>
+      <li><h3>First session</h3><p>An unhurried conversation about where you are and where you'd like to be.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap about-grid">
+    <div>
+      <p class="tag">About</p>
+      <h2>Elana Genger, LPC</h2>
+      <p>Elana Genger is a Licensed Professional Counselor and leads Elana Genger Counseling, a new independent practice in New Canaan, Connecticut.</p>
+      <div class="chips"><span>Licensed Professional Counselor</span><span>Private practice</span><span>New Canaan, CT</span></div>
+    </div>
+    <svg viewBox="0 0 260 280" aria-hidden="true">
+      <path d="M20 280V130a110 110 0 0 1 220 0v150z" fill="#4b3a5c"/>
+      <circle cx="130" cy="140" r="38" fill="#d9a441" opacity=".9"/>
+      <path d="M20 220c50-24 100-10 130-20s70-10 90 0v80H20z" fill="#b7c4b0" opacity=".85"/>
+      <path d="M20 250c60-14 120-4 160-12s50-4 60 0v42H20z" fill="#e7def0" opacity=".6"/>
+    </svg>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="tag">Good to know</p>
+    <h2>The practical bits</h2>
+    <div class="info-grid">
+      <div class="info"><h3>Where</h3><p>New Canaan, CT 06840</p></div>
+      <div class="info"><h3>Call</h3><a href="tel:+19179136700">(917) 913-6700</a></div>
+      <div class="info"><h3>Insurance &amp; payment</h3><p>Call to ask about insurance and payment.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ask" id="request">
+  <div class="wrap">
+    <div class="ask-box">
+      <h2>Request an appointment</h2>
+      <p>Leave a way to reach you and the times that suit you.</p>
+      <form id="f" novalidate>
+        <label for="n">Your name</label>
+        <input id="n" name="name" autocomplete="name" required>
+        <label for="c">Phone or email</label>
+        <input id="c" name="contact" autocomplete="email" required>
+        <label for="t">Best times to reach you</label>
+        <select id="t" name="times">
+          <option>Mornings</option><option>Afternoons</option><option>Evenings</option><option>Any time</option>
+        </select>
+        <p class="note">Please don't include health details here. You can share those privately later.</p>
+        <button class="btn btn-main" type="submit">Send request</button>
+        <p class="done" id="done" role="status">This is a concept. On the real site this goes straight to Elana Genger Counseling.</p>
+      </form>
+    </div>
+    <p class="crisis"><strong>In crisis?</strong> Call or text 988, any time.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Elana Genger Counseling &middot; New Canaan, CT</p>
+    <p class="by">Concept by Lug &amp; Lantern</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('done').style.display='block';});
+</script>
+</body>
+</html>
