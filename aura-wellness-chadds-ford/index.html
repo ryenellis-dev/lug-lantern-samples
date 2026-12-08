@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Aura Wellness · Counseling in Chadds Ford, PA</title>
+<meta name="description" content="Aura Wellness, a mental health counseling practice in Chadds Ford, Pennsylvania.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f2ee; --bg-2:#efe4dd; --ink:#2e2438; --ink-soft:#5f5367;
+  --plum:#5b3f6e; --plum-d:#45304f; --lilac:#c9b6dc; --apricot:#f0b48c; --peach:#f8d9c4; --sage:#a9bba3; --line:#e0d2c8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .45em;letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;color:var(--plum)}
+a{color:var(--plum)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;background:var(--plum);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--plum-d)}
+.btn-ghost{background:transparent;color:var(--plum);box-shadow:inset 0 0 0 2px var(--plum)}
+.btn-ghost:hover{background:var(--plum);color:#fff}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"Instrument Serif",Georgia,serif;font-size:25px}
+.top a.call{font-weight:600;text-decoration:none;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+
+.hero{position:relative;padding:20px 0 30px}
+.hero-grid{display:grid;gap:28px;align-items:center}
+.eyebrow{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--plum);font-weight:600;margin:0 0 12px}
+.hero h1{font-size:clamp(42px,11vw,76px)}
+.hero p.lead{font-size:19px;color:var(--ink-soft);max-width:32ch;margin:0 0 26px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.orb{position:relative;aspect-ratio:1;max-width:min(300px,80vw);width:100%;margin:0 auto}
+.orb svg{width:100%;height:100%;display:block}
+.glow{transform-origin:50% 50%;animation:breathe 9s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){.glow{animation:none}html{scroll-behavior:auto}}
+
+section{padding:64px 0}
+.sec-head{max-width:42ch;margin-bottom:30px}
+.sec-head h2{font-size:clamp(32px,7vw,46px)}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+.cards{display:grid;gap:16px}
+.card{background:#fffaf6;border:1px solid var(--line);border-radius:22px;padding:26px}
+.card h3{font-size:25px;margin-bottom:.3em}
+.card p{margin:0;color:var(--ink-soft)}
+.ring{width:42px;height:42px;border-radius:50%;margin-bottom:16px}
+
+.steps-sec{background:var(--ink);color:#f4edf6}
+.steps-sec .sec-head p{color:#cbbfd2}
+.steps-sec h2 em{color:var(--apricot)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:20px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start}
+.steps li::before{content:counter(s);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--apricot);color:var(--ink);font-family:"Instrument Serif",Georgia,serif;font-size:28px}
+.steps h3{font-size:24px;margin:.2em 0 .2em}
+.steps p{margin:0;color:#cbbfd2}
+
+.about{display:grid;gap:26px;align-items:center}
+.about .panel{background:linear-gradient(150deg,var(--peach),var(--lilac));border-radius:28px;padding:34px}
+.about .panel p{margin:0;font-family:"Instrument Serif",Georgia,serif;font-size:clamp(26px,6vw,34px);line-height:1.2}
+.about p.body{color:var(--ink-soft);margin:0 0 14px}
+
+.info{display:grid;gap:14px}
+.info div{background:#fffaf6;border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.info h3{font-family:"Hanken Grotesk",sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--plum);font-weight:600;margin:0 0 6px}
+.info p{margin:0;font-size:18px}
+.info a{font-weight:600;text-decoration:none}
+
+.req{background:var(--bg-2)}
+.form-box{background:#fffaf6;border-radius:26px;padding:26px;border:1px solid var(--line);max-width:620px}
+label{display:block;font-weight:600;margin:0 0 6px;font-size:15px}
+input,select,textarea{width:100%;min-height:52px;border:1px solid #cdbfb5;border-radius:14px;padding:12px 14px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--lilac);border-color:var(--plum)}
+.field{margin-bottom:16px}
+.note{font-size:14px;color:var(--ink-soft);margin:0 0 18px}
+.thanks{display:none;background:var(--peach);border-radius:16px;padding:18px;margin-top:16px;font-weight:500}
+.thanks.show{display:block}
+
+.crisis{text-align:center;padding:22px;font-size:16px;color:var(--ink-soft)}
+.crisis strong{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:15px;color:var(--ink-soft)}
+footer .by{font-size:13px;margin-top:6px}
+
+@media (min-width:760px){
+  .hero{padding:40px 0 40px}
+  .hero-grid{grid-template-columns:1.1fr .9fr}
+  .orb{max-width:440px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .steps li{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr 1fr}
+  .info{grid-template-columns:repeat(3,1fr)}
+  .form-box{padding:36px}
+}
+</style>
+</head>
+<body>
+<div class="ll-concept" role="note">Concept made for Aura Wellness by Lug &amp; Lantern. Not the official site.</div>
+<style>.ll-concept{position:sticky;top:0;z-index:9999;background:#1c2233;color:#f4f5f8;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px}</style>
+
+<header class="wrap top">
+  <a class="brand" href="#">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><defs><radialGradient id="lg" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#f8d9c4"/><stop offset=".6" stop-color="#f0b48c"/><stop offset="1" stop-color="#5b3f6e"/></radialGradient></defs><circle cx="17" cy="17" r="16" fill="url(#lg)"/></svg>
+    Aura Wellness
+  </a>
+  <a class="call" href="tel:+19858002989">985-800-2989</a>
+</header>
+
+<main>
+<section class="hero" style="padding-top:20px">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Counseling · Chadds Ford, PA</p>
+      <h1>Room to breathe, <em>and someone to talk to.</em></h1>
+      <p class="lead">Mental health counseling in Chadds Ford and the Brandywine Valley. Reach out, and we'll find a time.</p>
+      <div class="actions">
+        <a class="btn" href="#request">Request an appointment</a>
+        <a class="btn btn-ghost" href="tel:+19858002989">Call</a>
+      </div>
+    </div>
+    <div class="orb" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <defs>
+          <radialGradient id="g1" cx="50%" cy="46%" r="52%"><stop offset="0" stop-color="#fff4ea"/><stop offset=".35" stop-color="#f8d9c4"/><stop offset=".7" stop-color="#f0b48c" stop-opacity=".85"/><stop offset="1" stop-color="#c9b6dc" stop-opacity="0"/></radialGradient>
+          <radialGradient id="g2" cx="50%" cy="50%" r="50%"><stop offset=".55" stop-color="#c9b6dc" stop-opacity="0"/><stop offset=".8" stop-color="#c9b6dc" stop-opacity=".7"/><stop offset="1" stop-color="#c9b6dc" stop-opacity="0"/></radialGradient>
+          <clipPath id="cl"><circle cx="200" cy="200" r="170"/></clipPath>
+        </defs>
+        <circle class="glow" cx="200" cy="200" r="196" fill="url(#g2)"/>
+        <circle class="glow" cx="200" cy="196" r="150" fill="url(#g1)"/>
+        <g clip-path="url(#cl)"><path d="M40 300 C110 262 160 286 210 270 S320 236 370 262 L370 400 L40 400Z" fill="#a9bba3" opacity=".55"/>
+        <path d="M20 330 C100 300 170 322 230 308 S340 290 390 312 L390 400 L20 400Z" fill="#5b3f6e" opacity=".22"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>How we can <em>help</em></h2>
+      <p>Talk therapy with a licensed mental health counselor. Ask when you call about what fits you.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="ring" style="background:radial-gradient(circle,#f8d9c4,#f0b48c)"></div><h3>Individual counseling</h3><p>One-on-one sessions to work through what's weighing on you, at your pace.</p></div>
+      <div class="card"><div class="ring" style="background:radial-gradient(circle,#efe4f7,#c9b6dc)"></div><h3>Stress and anxiety</h3><p>Practical ways to steady your days when worry or pressure builds up.</p></div>
+      <div class="card"><div class="ring" style="background:radial-gradient(circle,#e3ecdf,#a9bba3)"></div><h3>Life changes</h3><p>Support through the big shifts: work, family, loss, or starting over.</p></div>
+      <div class="card"><div class="ring" style="background:radial-gradient(circle,#c9b6dc,#5b3f6e)"></div><h3>Mood and wellbeing</h3><p>A steady place to look at low moods and build habits that help you feel more like yourself.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="steps-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Getting started is <em>simple</em></h2>
+      <p>Three steps from hello to your first session.</p>
+    </div>
+    <ol class="steps">
+      <li><div><h3>Reach out</h3><p>Send a short request or call. No details needed yet.</p></div></li>
+      <li><div><h3>A quick chat</h3><p>We call you back to answer questions and find a time.</p></div></li>
+      <li><div><h3>First session</h3><p>Meet your counselor and set goals together.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="panel"><p>A new counseling practice, close to home in Chadds Ford.</p></div>
+    <div>
+      <div class="sec-head" style="margin-bottom:14px"><h2>About <em>Aura Wellness</em></h2></div>
+      <p class="body">Aura Wellness is a mental health counseling practice in Chadds Ford, Pennsylvania, led by Anthony Edwards.</p>
+      <p class="body">We're just opening our doors. Call or send a request, and we'll talk through what you're looking for.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="info">
+      <div><h3>Where</h3><p>Chadds Ford, PA 19317</p></div>
+      <div><h3>Phone</h3><p><a href="tel:+19858002989">985-800-2989</a></p></div>
+      <div><h3>Insurance &amp; payment</h3><p>Call to ask about insurance and payment.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="req" id="request">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Request an <em>appointment</em></h2>
+      <p>Leave your name and the best way to reach you. We'll get back to you.</p>
+    </div>
+    <form class="form-box" id="f">
+      <div class="field"><label for="n">Your name</label><input id="n" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="c">Phone or email</label><input id="c" name="contact" autocomplete="email" required></div>
+      <div class="field"><label for="t">Best times to reach you</label>
+        <select id="t" name="times"><option>Weekday mornings</option><option>Weekday afternoons</option><option>Weekday evenings</option><option>Any time</option></select></div>
+      <div class="field"><label for="m">Anything else? (optional)</label><textarea id="m" name="msg"></textarea></div>
+      <p class="note">Please don't include health details here.</p>
+      <button class="btn" type="submit">Send request</button>
+      <div class="thanks" id="thanks" role="status">This is a concept. On the real site this goes straight to Aura Wellness.</div>
+    </form>
+  </div>
+</section>
+
+<p class="crisis">In crisis? <strong>Call or text 988.</strong></p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Aura Wellness · Chadds Ford, PA</div>
+    <div class="by">Concept by Lug &amp; Lantern</div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('thanks').classList.add('show');});
+</script>
+</body>
+</html>
