@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CGS Counseling · Greenfield, MA</title>
+<meta name="description" content="Counseling with Chelsea Greene Shillieto in downtown Greenfield, Massachusetts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f1e7; --paper-2:#efe6d4; --ink:#1f3a35; --ink-soft:#4b625d;
+  --river:#2f6f68; --river-d:#235650; --maize:#e3a63d; --maize-l:#f4d79c; --rust:#b5532f; --line:#d9ccb2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0 0 .5em}
+a{color:var(--river-d)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:600;text-decoration:none;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--river-d)}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"Young Serif",Georgia,serif;font-size:20px}
+.brand svg{flex:none}
+.top a.call{font-weight:600;text-decoration:none;color:var(--ink);white-space:nowrap;min-height:44px;display:flex;align-items:center}
+
+/* hero */
+.hero{padding:18px 0 0}
+.hero-grid{display:grid;gap:26px}
+.eyebrow{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--river);font-weight:600;margin:0 0 10px}
+.hero h1{font-size:clamp(34px,8vw,58px)}
+.hero p.lead{font-size:19px;color:var(--ink-soft);max-width:30ch;margin:0 0 24px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.art{border-radius:28px;overflow:hidden;background:var(--maize-l);aspect-ratio:4/3}
+.art svg{display:block;width:100%;height:100%}
+.water{animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-40px)}}
+@media (prefers-reduced-motion:reduce){.water{animation:none}html{scroll-behavior:auto}}
+
+section{padding:64px 0}
+.sec-head{max-width:40ch;margin-bottom:28px}
+.sec-head h2{font-size:clamp(28px,6vw,40px)}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* services */
+.cards{display:grid;gap:16px}
+.card{background:#fffaf0;border:1px solid var(--line);border-radius:20px;padding:24px}
+.card h3{font-size:22px;margin-bottom:.35em}
+.card p{margin:0;color:var(--ink-soft)}
+.dot{width:38px;height:38px;border-radius:50%;margin-bottom:14px;display:grid;place-items:center}
+
+/* steps */
+.steps-sec{background:var(--ink);color:var(--paper)}
+.steps-sec .sec-head p{color:#c9d6d1}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:18px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start}
+.steps li::before{content:counter(s);width:52px;height:52px;border-radius:50%;background:var(--maize);color:var(--ink);display:grid;place-items:center;font-family:"Young Serif",Georgia,serif;font-size:22px}
+.steps h3{font-size:21px;margin:.2em 0 .2em}
+.steps p{margin:0;color:#c9d6d1}
+
+/* about */
+.about{display:grid;gap:26px;align-items:center}
+.about-mark{background:var(--paper-2);border-radius:28px;aspect-ratio:1/1;max-width:340px;width:100%;display:grid;place-items:center}
+.about p{max-width:58ch}
+
+/* info */
+.info{display:grid;gap:14px}
+.info div{background:#fffaf0;border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.info dt{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--river);font-weight:600;margin-bottom:4px}
+.info dd{margin:0;font-size:18px}
+
+/* form */
+.req{background:var(--paper-2)}
+form{display:grid;gap:16px;max-width:560px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:inherit;font-weight:400;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:#fffdf8;color:var(--ink);min-height:52px;width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--maize);outline-offset:1px;border-color:var(--ink)}
+.note{font-size:15px;color:var(--rust);margin:0}
+.done{display:none;background:#fffaf0;border:2px solid var(--river);border-radius:18px;padding:20px;max-width:560px;font-weight:500}
+.done.show{display:block}
+
+.crisis{background:var(--maize-l);text-align:center;padding:18px 22px;font-weight:500}
+.crisis a{font-weight:700;color:var(--ink)}
+footer{padding:32px 0 40px;font-size:15px;color:var(--ink-soft)}
+footer .small{font-size:13px;margin-top:4px}
+
+@media (min-width:760px){
+  .hero{padding-top:36px}
+  .hero-grid{grid-template-columns:1.05fr 1fr;align-items:center;gap:48px}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr);gap:28px}
+  .steps li{grid-template-columns:1fr}
+  .about{grid-template-columns:340px 1fr;gap:48px}
+  .info{grid-template-columns:repeat(3,1fr)}
+  section{padding:88px 0}
+}
+</style>
+</head>
+<body>
+<div class="ll-concept" role="note">Concept made for CGS Counseling by Lug &amp; Lantern. Not the official site.</div>
+<style>.ll-concept{position:sticky;top:0;z-index:9999;background:#1c2233;color:#f4f5f8;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px}</style>
+
+<header class="wrap top">
+  <a class="brand" href="#top" aria-label="CGS Counseling, home">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#2f6f68"/><path d="M5 21c4-3 8-3 12 0s8 3 12 0" stroke="#f4d79c" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="22" cy="12" r="4" fill="#e3a63d"/></svg>
+    CGS Counseling
+  </a>
+  <a class="call" href="tel:+16036164559">603-616-4559</a>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding-bottom:40px">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Greenfield, Massachusetts</p>
+        <h1>A steady place to talk things through.</h1>
+        <p class="lead">One-on-one counseling with Chelsea Greene Shillieto, in downtown Greenfield.</p>
+        <div class="actions">
+          <a class="btn" href="#request">Request an appointment</a>
+          <a class="btn btn-ghost" href="tel:+16036164559">Call</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+          <rect width="400" height="300" fill="#f4d79c"/>
+          <circle cx="292" cy="92" r="42" fill="#e3a63d"/>
+          <path d="M0 170 C70 120 130 130 190 150 S320 120 400 140 V300 H0Z" fill="#7aa08f"/>
+          <path d="M0 200 C80 165 150 175 220 190 S340 170 400 185 V300 H0Z" fill="#2f6f68"/>
+          <g class="water">
+            <path d="M-40 236 C20 222 60 250 120 236 S220 222 280 236 S380 250 460 234 V300 H-40Z" fill="#1f3a35"/>
+            <path d="M-20 252 C30 246 60 258 110 252 M150 258 C200 250 230 262 280 256 M320 250 C350 246 380 254 420 250" stroke="#f4d79c" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How counseling can help</h2>
+        <p>A private hour that's just for you.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="dot" style="background:#dbe7e1"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="#2f6f68"/></svg></div>
+          <h3>Individual counseling</h3>
+          <p>Regular one-on-one sessions at a pace that suits you.</p>
+        </article>
+        <article class="card">
+          <div class="dot" style="background:#f6e2b8"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 12c3-3 5-3 8 0s5 3 8 0" stroke="#b5532f" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div>
+          <h3>Stress &amp; worry</h3>
+          <p>Room to slow down, sort out what's weighing on you, and find what helps.</p>
+        </article>
+        <article class="card">
+          <div class="dot" style="background:#e5dccb"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" stroke="#1f3a35" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+          <h3>Mood &amp; life changes</h3>
+          <p>Support through low stretches, transitions, and hard seasons.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Getting started</h2>
+        <p>Three simple steps.</p>
+      </div>
+      <ol class="steps">
+        <li><div><h3>Reach out</h3><p>Send a request below or call. Just your name, how to reach you, and good times.</p></div></li>
+        <li><div><h3>A short call</h3><p>Chelsea gets back to you to answer questions and see if it's a good fit.</p></div></li>
+        <li><div><h3>First session</h3><p>Meet at the office on Main Street and start at your own pace.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="about-mark" aria-hidden="true">
+        <svg width="70%" viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="#f6f1e7"/><path d="M28 120c24-18 48-18 72 0s48 18 72 0" stroke="#2f6f68" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M40 146c20-14 40-14 60 0s40 14 60 0" stroke="#7aa08f" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="128" cy="70" r="20" fill="#e3a63d"/></svg>
+      </div>
+      <div>
+        <p class="eyebrow">About</p>
+        <h2>Chelsea Greene Shillieto</h2>
+        <p>Chelsea is a mental health counselor and the owner of CGS Counseling, a new private practice in downtown Greenfield.</p>
+        <a class="btn" href="#request">Request an appointment</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><h2>Good to know</h2></div>
+      <dl class="info">
+        <div><dt>Office</dt><dd>278 Main St, Suite 302<br>Greenfield, MA 01301</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+16036164559">603-616-4559</a></dd></div>
+        <div><dt>Insurance &amp; payment</dt><dd>Call to ask about insurance and payment.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="req" id="request">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Request an appointment</h2>
+        <p>Chelsea will reach out to find a time.</p>
+      </div>
+      <form id="f" novalidate>
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Phone or email<input name="contact" autocomplete="email" required></label>
+        <label>Best times to reach you
+          <select name="times"><option>Weekday mornings</option><option>Weekday afternoons</option><option>Evenings</option><option>Any time</option></select>
+        </label>
+        <p class="note">Please don't include health details here.</p>
+        <button class="btn" type="submit">Send request</button>
+      </form>
+      <div class="done" id="done" role="status">This is a concept. On the real site this goes straight to CGS Counseling.</div>
+    </div>
+  </section>
+
+  <div class="crisis">In crisis? Call or text <a href="tel:988">988</a>.</div>
+</main>
+
+<footer class="wrap">
+  <div>© 2026 CGS Counseling · Greenfield, MA</div>
+  <div class="small">Concept by Lug &amp; Lantern</div>
+</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  this.style.display='none';
+  document.getElementById('done').classList.add('show');
+});
+</script>
+</body>
+</html>
